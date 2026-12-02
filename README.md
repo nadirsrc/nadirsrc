@@ -1,5 +1,5 @@
 <p>
-  <a href="https://nadirprojects.me"><img alt="3D dark monochrome Y2K chrome sculpture with reaching hands and metallic orbital ring" src="./assets/hero-3d.png" width="840" height="337" /></a>
+  <a href="https://nadirprojects.me"><img alt="Monochrome black and white illustrated reaching hands banner" src="./assets/banner.jpg" width="840" height="472" /></a>
 </p>
 <p>
   <a href="https://nadirprojects.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" /><img alt="Muhammad Nadir, Full-Stack Web Developer, nadirprojects.me" src="./assets/header-dark.svg" width="840" height="128" /></picture></a>
