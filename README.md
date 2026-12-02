@@ -1,8 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Muhammad Nadir, Full-Stack Web Developer" src="./assets/hero-dark.svg" width="840" height="228" />
-</picture>
+<p>
+  <a href="https://nadirprojects.me"><img alt="3D dark monochrome Y2K chrome sculpture with reaching hands and metallic orbital ring" src="./assets/hero-3d.png" width="840" height="337" /></a>
+</p>
+<p>
+  <a href="https://nadirprojects.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" /><img alt="Muhammad Nadir, Full-Stack Web Developer, nadirprojects.me" src="./assets/header-dark.svg" width="840" height="128" /></picture></a>
+</p>
 
 I build browser applications, backend APIs, and Node.js automation workflows with an emphasis on clear structure, responsive layouts, and predictable behavior. Most of my day-to-day work pairs Next.js and React on the frontend with Laravel, PHP, and Node.js runtimes behind the interface.
 
@@ -31,19 +32,19 @@ I build browser applications, backend APIs, and Node.js automation workflows wit
 
 | Project | Scope | Stack | Link |
 |---|---|---|---|
-| Misa Bot Showcase | Command explorer and documentation microsite for a Node.js and Baileys WhatsApp runtime | JavaScript, HTML, CSS | [Open live site](https://nadirprojects.vercel.app/Projects/MisaBot/) |
+| Misa Bot Showcase | Command explorer and documentation microsite for a Node.js and Baileys WhatsApp runtime | JavaScript, HTML, CSS | [Open live site](https://nadirprojects.me/Projects/MisaBot/) |
 | rapiklin-laundry | Laundry point-of-sale and operational app with Admin and Cashier roles, service CRUD, and financial reports | Laravel, Blade, PHP | [View repository](https://github.com/nadirsrc/rapiklin-laundry) |
-| Motorcycle Loan Calculator | Client-side financing simulator with OTR price controls, down-payment presets, and Rupiah amortization schedules | HTML, CSS, JavaScript | [Open live site](https://nadirprojects.vercel.app/Projects/MotorcycleCalculator/) |
-| Cinemax TIX | Cinema ticket reservation interface with showtime selection and interactive seat picking | React, Vite, CSS | [Open live site](https://nadirprojects.vercel.app/Projects/CinemaxTIX/) |
+| Motorcycle Loan Calculator | Client-side financing simulator with OTR price controls, down-payment presets, and Rupiah amortization schedules | HTML, CSS, JavaScript | [Open live site](https://nadirprojects.me/Projects/MotorcycleCalculator/) |
+| Cinemax TIX | Cinema ticket reservation interface with showtime selection and interactive seat picking | React, Vite, CSS | [Open live site](https://nadirprojects.me/Projects/CinemaxTIX/) |
 | pesanmakan | Food ordering web application built on Laravel Blade views and relational transaction models | Laravel, Blade, PHP | [View repository](https://github.com/nadirsrc/pesanmakan) |
 | tiketbooking | Event and ticket booking web application | Laravel, Blade, PHP | [View repository](https://github.com/nadirsrc/tiketbooking) |
 | perpus-digital-laravel | Digital library catalog and borrowing system | Laravel, Blade, PHP | [View repository](https://github.com/nadirsrc/perpus-digital-laravel) |
-| Interactive Math | Real-time circle equation and coordinate transformation visualizer | HTML, Tailwind CSS, JavaScript | [Open live site](https://nadirprojects.vercel.app/Projects/MathWebsite/) |
+| Interactive Math | Real-time circle equation and coordinate transformation visualizer | HTML, Tailwind CSS, JavaScript | [Open live site](https://nadirprojects.me/Projects/MathWebsite/) |
 
 ## Connect
 
 <p>
-  <a href="https://nadirprojects.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/portfolio-light.svg" /><img alt="Open portfolio archive" src="./assets/links/portfolio-dark.svg" width="110" height="36" /></picture></a>
+  <a href="https://nadirprojects.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/portfolio-light.svg" /><img alt="Open nadirprojects.me" src="./assets/links/portfolio-dark.svg" width="152" height="36" /></picture></a>
   <a href="mailto:nadir.devs@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/email-light.svg" /><img alt="Email nadir.devs@gmail.com" src="./assets/links/email-dark.svg" width="92" height="36" /></picture></a>
   <a href="https://instagram.com/nadirxyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/instagram-light.svg" /><img alt="Instagram @nadirxyz" src="./assets/links/instagram-dark.svg" width="118" height="36" /></picture></a>
   <a href="https://tiktok.com/@nadzxv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/tiktok-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/tiktok-light.svg" /><img alt="TikTok @nadzxv" src="./assets/links/tiktok-dark.svg" width="98" height="36" /></picture></a>

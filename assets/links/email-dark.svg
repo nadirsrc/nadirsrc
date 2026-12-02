@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="92" height="36" viewBox="0 0 92 36" role="img" aria-label="Email nadir.devs@gmail.com">
   <defs>
     <linearGradient id="linkDark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#222D40"/>
-      <stop offset="100%" stop-color="#131B29"/>
+      <stop offset="0%" stop-color="#1C1C1F"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="91" height="35" rx="17.5" fill="url(#linkDark)" stroke="#475569" stroke-width="1"/>
-  <path d="M 18 2 L 74 2" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" stroke-linecap="round"/>
-  <g transform="translate(11,8) scale(0.833)" fill="none" stroke="#60B6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0.5" y="0.5" width="91" height="35" rx="17.5" fill="url(#linkDark)" stroke="#3F3F46" stroke-width="1"/>
+  <path d="M 18 2 L 74 2" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" stroke-linecap="round"/>
+  <g transform="translate(11,8) scale(0.833)" fill="none" stroke="#F4F4F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
     <path d="M3.5 6.5L12 13l8.5-6.5"/>
   </g>
-  <text x="38" y="22.5" fill="#F8FAFC" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Email</text>
+  <text x="38" y="22.5" fill="#F4F4F5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Email</text>
 </svg>
