@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="34" viewBox="0 0 92 34" role="img" aria-label="GSAP">
+  <defs>
+    <linearGradient id="pillLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="91" height="33" rx="16.5" fill="url(#pillLight)" stroke="#94A3B8" stroke-width="1"/>
+  <path d="M 17 2 L 75 2" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1" stroke-linecap="round"/>
+  <g transform="translate(10,7) scale(0.833)" fill="none" stroke="#0064B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9.2"/>
+    <path d="M6.8 14.2c1.8-3.5 3.4-5.2 5-5.2 1.7 0 2.7 5.8 4.4 5.8 1.1 0 2-1.2 2.7-3"/>
+  </g>
+  <text x="37" y="21.5" fill="#0F172A" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">GSAP</text>
+</svg>

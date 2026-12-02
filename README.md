@@ -1,10 +1,31 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Muhammad Nadir, Full-Stack Web Developer, Y2K profile header" src="./assets/hero-dark.svg" width="840" height="240" />
+  <img alt="Muhammad Nadir, Full-Stack Web Developer" src="./assets/hero-dark.svg" width="840" height="228" />
 </picture>
 
-I build browser applications, backend APIs, and Node.js automation tools with an emphasis on clear structure, responsive layouts, and predictable behavior. Most of my work pairs Next.js and React on the frontend with Laravel, PHP, and Node.js runtimes behind the interface.
+I build browser applications, backend APIs, and Node.js automation workflows with an emphasis on clear structure, responsive layouts, and predictable behavior. Most of my day-to-day work pairs Next.js and React on the frontend with Laravel, PHP, and Node.js runtimes behind the interface.
+
+## Languages and tools
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/html5-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/html5-light.svg" /><img alt="HTML5" src="./assets/tech/html5-dark.svg" width="94" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/css3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/css3-light.svg" /><img alt="CSS3" src="./assets/tech/css3-dark.svg" width="88" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/javascript-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/javascript-light.svg" /><img alt="JavaScript" src="./assets/tech/javascript-dark.svg" width="120" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/typescript-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/typescript-light.svg" /><img alt="TypeScript" src="./assets/tech/typescript-dark.svg" width="122" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/react-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/react-light.svg" /><img alt="React" src="./assets/tech/react-dark.svg" width="92" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/nextjs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/nextjs-light.svg" /><img alt="Next.js" src="./assets/tech/nextjs-dark.svg" width="102" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/tailwind-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/tailwind-light.svg" /><img alt="Tailwind CSS" src="./assets/tech/tailwind-dark.svg" width="126" height="34" /></picture>
+</p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/php-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/php-light.svg" /><img alt="PHP" src="./assets/tech/php-dark.svg" width="84" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/laravel-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/laravel-light.svg" /><img alt="Laravel" src="./assets/tech/laravel-dark.svg" width="102" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/nodejs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/nodejs-light.svg" /><img alt="Node.js" src="./assets/tech/nodejs-dark.svg" width="104" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/gsap-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/gsap-light.svg" /><img alt="GSAP" src="./assets/tech/gsap-dark.svg" width="92" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/vite-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/vite-light.svg" /><img alt="Vite" src="./assets/tech/vite-dark.svg" width="84" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/git-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/git-light.svg" /><img alt="Git" src="./assets/tech/git-dark.svg" width="78" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/vercel-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech/vercel-light.svg" /><img alt="Vercel" src="./assets/tech/vercel-dark.svg" width="96" height="34" /></picture>
+</p>
 
 ## Selected work
 
@@ -19,14 +40,12 @@ I build browser applications, backend APIs, and Node.js automation tools with an
 | perpus-digital-laravel | Digital library catalog and borrowing system | Laravel, Blade, PHP | [View repository](https://github.com/nadirsrc/perpus-digital-laravel) |
 | Interactive Math | Real-time circle equation and coordinate transformation visualizer | HTML, Tailwind CSS, JavaScript | [Open live site](https://nadirprojects.vercel.app/Projects/MathWebsite/) |
 
-## Core stack
+## Connect
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img alt="Core technical stack across Frontend, Backend, and Tooling" src="./assets/stack-dark.svg" width="840" height="192" />
-</picture>
-
-## Links
-
-[Open portfolio archive](https://nadirprojects.vercel.app) &middot; [Email nadir.devs@gmail.com](mailto:nadir.devs@gmail.com) &middot; [Instagram @nadirxyz](https://instagram.com/nadirxyz) &middot; [TikTok @nadzxv](https://tiktok.com/@nadzxv) &middot; [Listen on Spotify](https://open.spotify.com/user/stut6mtwzutyagwcrxizicb6o)
+<p>
+  <a href="https://nadirprojects.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/portfolio-light.svg" /><img alt="Open portfolio archive" src="./assets/links/portfolio-dark.svg" width="110" height="36" /></picture></a>
+  <a href="mailto:nadir.devs@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/email-light.svg" /><img alt="Email nadir.devs@gmail.com" src="./assets/links/email-dark.svg" width="92" height="36" /></picture></a>
+  <a href="https://instagram.com/nadirxyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/instagram-light.svg" /><img alt="Instagram @nadirxyz" src="./assets/links/instagram-dark.svg" width="118" height="36" /></picture></a>
+  <a href="https://tiktok.com/@nadzxv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/tiktok-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/tiktok-light.svg" /><img alt="TikTok @nadzxv" src="./assets/links/tiktok-dark.svg" width="98" height="36" /></picture></a>
+  <a href="https://open.spotify.com/user/stut6mtwzutyagwcrxizicb6o"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/spotify-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/links/spotify-light.svg" /><img alt="Spotify profile" src="./assets/links/spotify-dark.svg" width="102" height="36" /></picture></a>
+</p>

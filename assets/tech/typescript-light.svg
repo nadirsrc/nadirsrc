@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="34" viewBox="0 0 122 34" role="img" aria-label="TypeScript">
+  <defs>
+    <linearGradient id="pillLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="121" height="33" rx="16.5" fill="url(#pillLight)" stroke="#94A3B8" stroke-width="1"/>
+  <path d="M 17 2 L 105 2" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1" stroke-linecap="round"/>
+  <g transform="translate(10,7) scale(0.833)">
+    <rect x="2" y="2" width="20" height="20" rx="3" fill="#3178C6"/>
+    <path d="M5.5 11.4h6.1v1.5H9.5v6.8H7.7v-6.8H5.5v-1.5zm7.8 5.9c.4.6.9 1 1.8 1 .8 0 1.3-.3 1.3-.8 0-.5-.4-.7-1.3-1.1l-.5-.2c-1.4-.5-2.3-1.2-2.3-2.6 0-1.3 1-2.4 2.7-2.4 1.2 0 2.1.4 2.7 1.4l-1.4.9c-.3-.5-.7-.8-1.3-.8-.6 0-.9.3-.9.7 0 .5.3.7 1.2 1.1l.5.2c1.6.6 2.5 1.3 2.5 2.8 0 1.6-1.3 2.5-3.1 2.5-1.7 0-2.9-.8-3.4-1.8l1.5-.9z" fill="#FFFFFF"/>
+  </g>
+  <text x="37" y="21.5" fill="#0F172A" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+</svg>
