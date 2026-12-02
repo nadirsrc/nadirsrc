@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="118" height="36" viewBox="0 0 118 36" role="img" aria-label="Instagram @nadirxyz">
   <defs>
     <linearGradient id="linkDark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#222D40"/>
-      <stop offset="100%" stop-color="#131B29"/>
+      <stop offset="0%" stop-color="#1C1C1F"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="117" height="35" rx="17.5" fill="url(#linkDark)" stroke="#475569" stroke-width="1"/>
-  <path d="M 18 2 L 100 2" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" stroke-linecap="round"/>
+  <rect x="0.5" y="0.5" width="117" height="35" rx="17.5" fill="url(#linkDark)" stroke="#3F3F46" stroke-width="1"/>
+  <path d="M 18 2 L 100 2" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" stroke-linecap="round"/>
   <g transform="translate(11,8) scale(0.833)" fill="none" stroke="#E4405F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3" y="3" width="18" height="18" rx="5"/>
     <circle cx="12" cy="12" r="4"/>
     <circle cx="17.2" cy="6.8" r="1" fill="#E4405F" stroke="none"/>
   </g>
-  <text x="38" y="22.5" fill="#F8FAFC" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Instagram</text>
+  <text x="38" y="22.5" fill="#F4F4F5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Instagram</text>
 </svg>

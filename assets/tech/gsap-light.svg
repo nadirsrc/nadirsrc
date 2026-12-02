@@ -7,7 +7,7 @@
   </defs>
   <rect x="0.5" y="0.5" width="91" height="33" rx="16.5" fill="url(#pillLight)" stroke="#94A3B8" stroke-width="1"/>
   <path d="M 17 2 L 75 2" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1" stroke-linecap="round"/>
-  <g transform="translate(10,7) scale(0.833)" fill="none" stroke="#0064B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(10,7) scale(0.833)" fill="none" stroke="#18181B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="9.2"/>
     <path d="M6.8 14.2c1.8-3.5 3.4-5.2 5-5.2 1.7 0 2.7 5.8 4.4 5.8 1.1 0 2-1.2 2.7-3"/>
   </g>

@@ -2,14 +2,14 @@
   <defs>
     <linearGradient id="linkLight" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#E4E4E7"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="91" height="35" rx="17.5" fill="url(#linkLight)" stroke="#94A3B8" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="91" height="35" rx="17.5" fill="url(#linkLight)" stroke="#A1A1AA" stroke-width="1"/>
   <path d="M 18 2 L 74 2" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1" stroke-linecap="round"/>
-  <g transform="translate(11,8) scale(0.833)" fill="none" stroke="#0064B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(11,8) scale(0.833)" fill="none" stroke="#18181B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
     <path d="M3.5 6.5L12 13l8.5-6.5"/>
   </g>
-  <text x="38" y="22.5" fill="#0F172A" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Email</text>
+  <text x="38" y="22.5" fill="#09090B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Email</text>
 </svg>

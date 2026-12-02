@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="34" viewBox="0 0 120 34" role="img" aria-label="JavaScript">
   <defs>
     <linearGradient id="pillDark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#222D40"/>
-      <stop offset="100%" stop-color="#131B29"/>
+      <stop offset="0%" stop-color="#1C1C1F"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="119" height="33" rx="16.5" fill="url(#pillDark)" stroke="#475569" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="119" height="33" rx="16.5" fill="url(#pillDark)" stroke="#3F3F46" stroke-width="1"/>
   <path d="M 17 2 L 103 2" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" stroke-linecap="round"/>
   <g transform="translate(10,7) scale(0.833)">
     <rect x="2" y="2" width="20" height="20" rx="3" fill="#F7DF1E"/>

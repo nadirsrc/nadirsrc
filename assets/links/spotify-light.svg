@@ -2,10 +2,10 @@
   <defs>
     <linearGradient id="linkLight" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#E4E4E7"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="101" height="35" rx="17.5" fill="url(#linkLight)" stroke="#94A3B8" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="101" height="35" rx="17.5" fill="url(#linkLight)" stroke="#A1A1AA" stroke-width="1"/>
   <path d="M 18 2 L 84 2" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1" stroke-linecap="round"/>
   <g transform="translate(11,8) scale(0.833)">
     <circle cx="12" cy="12" r="10" fill="#1DB954"/>
@@ -13,5 +13,5 @@
     <path d="M7.9 12.6c2.8-.8 5.9-.6 8.3.7" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
     <path d="M8.6 15.6c2.2-.6 4.6-.4 6.5.6" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
   </g>
-  <text x="38" y="22.5" fill="#0F172A" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Spotify</text>
+  <text x="38" y="22.5" fill="#09090B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Spotify</text>
 </svg>

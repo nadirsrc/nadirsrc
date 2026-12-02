@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="110" height="36" viewBox="0 0 110 36" role="img" aria-label="Open portfolio archive">
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="36" viewBox="0 0 152 36" role="img" aria-label="Open nadirprojects.me">
   <defs>
-    <linearGradient id="ctaCobalt" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1D84E2"/>
-      <stop offset="52%" stop-color="#0064B7"/>
-      <stop offset="100%" stop-color="#004C8C"/>
+    <linearGradient id="ctaDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#E4E4E7"/>
+      <stop offset="100%" stop-color="#D4D4D8"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="109" height="35" rx="17.5" fill="url(#ctaCobalt)" stroke="#60B6FF" stroke-opacity="0.55" stroke-width="1"/>
-  <path d="M 18 2 L 92 2" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1" stroke-linecap="round"/>
-  <g transform="translate(11,8) scale(0.833)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0.5" y="0.5" width="151" height="35" rx="17.5" fill="url(#ctaDark)" stroke="#FFFFFF" stroke-width="1"/>
+  <g transform="translate(11,8) scale(0.833)" fill="none" stroke="#09090B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="9.5"/>
     <path d="M2.8 12h18.4M12 2.5a14 14 0 0 1 0 19M12 2.5a14 14 0 0 0 0 19"/>
   </g>
-  <text x="38" y="22.5" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">Portfolio</text>
+  <text x="38" y="22.5" fill="#09090B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">nadirprojects.me</text>
 </svg>
