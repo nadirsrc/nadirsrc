@@ -1,5 +1,5 @@
 <p>
-  <a href="https://nadirprojects.me"><img alt="Monochrome black and white illustrated reaching hands banner" src="./assets/banner.jpg" width="840" height="472" /></a>
+  <a href="https://nadirprojects.me"><img alt="Monochrome black and white illustrated reaching hands banner" src="./assets/banner-v2.png" width="840" height="262" /></a>
 </p>
 <p>
   <a href="https://nadirprojects.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" /><img alt="Muhammad Nadir, Full-Stack Web Developer, nadirprojects.me" src="./assets/header-dark.svg" width="840" height="128" /></picture></a>
