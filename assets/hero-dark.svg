@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="228" viewBox="0 0 840 228" role="img" aria-label="Muhammad Nadir, Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131B2B"/>
+      <stop offset="55%" stop-color="#0E1420"/>
+      <stop offset="100%" stop-color="#0B111C"/>
+    </linearGradient>
+    <linearGradient id="rimDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.7"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="cobaltPillDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D84E2"/>
+      <stop offset="52%" stop-color="#0064B7"/>
+      <stop offset="100%" stop-color="#004C8C"/>
+    </linearGradient>
+    <linearGradient id="chromeArcDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#60B6FF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0064B7" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="glossDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClipDark">
+      <rect x="1" y="1" width="838" height="226" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="840" height="228" rx="22" fill="#0D1117"/>
+  <g clip-path="url(#cardClipDark)">
+    <rect x="1" y="1" width="838" height="226" rx="22" fill="url(#bgDark)"/>
+
+    <!-- Y2K Sweeping Chrome Orbital Curves (clear of copy zone) -->
+    <ellipse cx="758" cy="116" rx="186" ry="112" fill="none" stroke="url(#chromeArcDark)" stroke-width="1.5" transform="rotate(-14 758 116)"/>
+    <ellipse cx="774" cy="120" rx="142" ry="82" fill="none" stroke="url(#chromeArcDark)" stroke-width="1.2" transform="rotate(-14 774 120)"/>
+    <circle cx="748" cy="114" r="50" fill="#0064B7" fill-opacity="0.15" stroke="#60B6FF" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="748" cy="114" r="18" fill="#60B6FF" fill-opacity="0.18" stroke="#E2E8F0" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M 550 228 Q 685 114 840 164 L 840 228 Z" fill="#182336" fill-opacity="0.55"/>
+
+    <!-- Top Y2K Gloss Sheen -->
+    <path d="M 1 24 C 1 10 10 1 24 1 L 816 1 C 830 1 839 10 839 24 L 839 82 Q 420 104 1 70 Z" fill="url(#glossDark)"/>
+  </g>
+  <rect x="1" y="1" width="838" height="226" rx="22" fill="none" stroke="url(#rimDark)" stroke-width="1.2"/>
+
+  <!-- Clean Handle Line (no eyebrow pill) -->
+  <text x="38" y="52" fill="#60B6FF" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="600" letter-spacing="1.0">@nadirsrc  /  full-stack web &amp; automation</text>
+
+  <!-- Main Display -->
+  <text x="36" y="104" fill="#F8FAFC" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.0">Muhammad Nadir</text>
+  <text x="38" y="136" fill="#B6C4D8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="400">Building browser apps, backend APIs, and Node.js automation.</text>
+
+  <!-- Primary Y2K Cobalt Gloss CTA Pill + Inline Stack -->
+  <rect x="36" y="164" width="194" height="32" rx="16" fill="url(#cobaltPillDark)" stroke="#60B6FF" stroke-opacity="0.55" stroke-width="1"/>
+  <path d="M 52 166 L 214 166" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1" stroke-linecap="round"/>
+  <circle cx="54" cy="180" r="3.5" fill="#FFFFFF"/>
+  <text x="66" y="184.5" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">nadirprojects.vercel.app</text>
+
+  <text x="248" y="184.5" fill="#B6C4D8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">Next.js  /  React  /  Laravel  /  TypeScript  /  Node.js</text>
+</svg>
